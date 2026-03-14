@@ -1,0 +1,10 @@
+/target
+/repos
+demo_win.py
+bridge.py
+repogym.db
+repogym.db-*
+*.patch
+footprints.md
+README copy.md
+test_asbestos.py
